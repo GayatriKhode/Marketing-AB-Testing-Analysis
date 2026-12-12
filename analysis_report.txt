@@ -1,0 +1,34 @@
+A/B TEST ANALYSIS REPORT
+========================
+
+Experiment: Mock marketing campaign
+Control users: 1000
+Variant users: 1000
+
+RESULTS
+-------
+Control conversions: 98
+Control conversion rate: 9.80%
+
+Variant conversions: 128
+Variant conversion rate: 12.80%
+
+Relative lift of variant over control: 30.61%
+
+STATISTICAL TEST
+----------------
+Test: Welch's independent two-sample t-test on binary conversion outcomes
+t-statistic: 2.1202
+p-value: 0.0341
+Significance level: 0.05
+
+Conclusion: The difference is statistically significant at the 5% level.
+Higher observed conversion rate: Variant
+
+RECOMMENDATION
+--------------
+Use the result as a learning exercise. In a real campaign, confirm that users
+were randomly assigned, the experiment ran long enough, and the sample size
+was planned before making a business decision. A t-test on binary outcomes is
+a simple classroom approach; a two-proportion test is often preferred for
+conversion-rate experiments.
